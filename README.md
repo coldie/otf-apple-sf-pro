@@ -1,3 +1,5 @@
+
+
 # otf-apple-sf-pro
 
 This is an [Arch Linux](https://archlinux.org/) package that downloads
@@ -25,6 +27,8 @@ this package uses a simple numeric version (0, 1, 2...) that increments
 whenever the source files change.
 
 ## Installation
+
+Before building, make sure `p7zip` is installed.
 
 1. Clone this repository
 
@@ -60,4 +64,3 @@ The package scripts themselves are licensed under the MIT License.
 
 New York® is a trademark of Apple Inc., registered in the U.S. and
 other countries.
-
